@@ -1,0 +1,18 @@
+{
+  "switches": {
+    "sw-core-01": {
+      "id": "sw-core-01",
+      "vendor": "cisco",
+      "host": "192.168.1.30",
+      "username": "admin",
+      "password": "changeme"
+    },
+    "sw-tor-01": {
+      "id": "sw-tor-01",
+      "vendor": "juniper",
+      "host": "192.168.1.31",
+      "username": "admin",
+      "password": "changeme"
+    }
+  }
+}
